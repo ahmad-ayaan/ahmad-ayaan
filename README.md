@@ -70,7 +70,7 @@ A full-stack task management app with user registration/login and full CRUD for 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahmad-ayaan&show_icons=true&theme=dark&hide_border=true" width="48%" />
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmad-ayaan&theme=dark&hide_border=true" width="48%" />
 
 </div>
